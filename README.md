@@ -6,7 +6,7 @@
 
 **A cyber-emerald home for interactive learning and developer tools.**
 
-[Open the live experience](https://globalteccompany.vercel.app/) · [Explore the source](./gtc-landing-page/)
+[Open the live experience](https://globalteccompany.co.ke/) · [Explore the source](./gtc-landing-page/)
 
 </div>
 

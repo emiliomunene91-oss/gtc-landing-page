@@ -448,7 +448,7 @@ export default function GTCLandingPage() {
               </span>
             </div>
             <p className="text-[11px] font-mono text-emerald-300/70">
-              globalteccompany.vercel.app
+              globalteccompany.co.ke
             </p>
           </div>
         </div>
@@ -727,7 +727,7 @@ export default function GTCLandingPage() {
 
                 <div className="flex flex-wrap gap-3 pt-2">
                   <a
-                    href="https://globalteccompany.vercel.app"
+                    href="https://globalteccompany.co.ke"
                     target="_blank"
                     rel="noreferrer"
                     className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-500 text-[#02120d]"

@@ -2,7 +2,7 @@
 
 ![GTC Architectural Preview](./docs/gtc-preview-banner.svg)
 
-Official flagship web presence for **Globalteccompany (`globalteccompany.vercel.app`)**, featuring an interactive 3D glassmorphic architectural canvas, etched GTC story monoliths with hands-free 15-second auto-progression, and the executive portfolio of **Emilio Munene (Founder & CEO, GTC)**.
+Official flagship web presence for **Globalteccompany (`globalteccompany.co.ke`)**, featuring an interactive 3D glassmorphic architectural canvas, etched GTC story monoliths with hands-free 15-second auto-progression, and the executive portfolio of **Emilio Munene (Founder & CEO, GTC)**.
 
 ## Core Highlights
 - **3D Cyber-Emerald Architectural Canvas**: Real-time perspective floor grids, glowing circuit conduits, undulating silk-wave horizons, and translucent glass monoliths (`#10b981` / `#34d399` / `#22d3ee`).
