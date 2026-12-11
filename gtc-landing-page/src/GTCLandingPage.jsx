@@ -21,6 +21,7 @@ import {
   Linkedin,
   Mail
 } from 'lucide-react';
+import previewBanner from '../docs/gtc-preview-banner.svg';
 
 const SLIDE_DURATION_MS = 15000;
 
@@ -498,112 +499,100 @@ export default function GTCLandingPage() {
       </header>
 
       {/* Main Architectural Stage */}
-      <main className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 pt-10 pb-28 min-h-[calc(100vh-84px)] grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        {/* Left Narrative Column */}
-        <div className="lg:col-span-7 space-y-6">
-          <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-400/30 backdrop-blur-md">
-            <Sparkles className="w-3.5 h-3.5 text-emerald-300" />
-            <span className="text-xs font-mono tracking-wider text-emerald-200">
-              {currentScene.badge}
-            </span>
-          </div>
-
-          {/* Inline App Pill */}
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-[#041f17]/80 border border-emerald-400/25 backdrop-blur-md ml-0 sm:ml-3">
-            <Terminal className="w-4 h-4 text-emerald-400" />
-            <Cpu className="w-4 h-4 text-cyan-300" />
-            <Code2 className="w-4 h-4 text-emerald-300" />
-            <Bot className="w-4 h-4 text-cyan-400" />
-          </div>
-
-          <h1 className="text-3xl sm:text-5xl lg:text-[52px] font-bold tracking-tight leading-[1.1] text-white">
-            {currentScene.title}
-          </h1>
-
-          <p className="text-base sm:text-lg text-emerald-100/75 max-w-2xl leading-relaxed">
-            {currentScene.subtitle}
-          </p>
-
-          {/* Action Buttons */}
-          <div className="flex flex-wrap items-center gap-4 pt-2">
-            <button
-              onClick={handlePrimaryAction}
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl font-semibold text-sm bg-gradient-to-r from-emerald-400 via-emerald-500 to-cyan-400 text-[#02130e] shadow-xl shadow-emerald-500/25 hover:scale-[1.02] transition cursor-pointer"
-            >
-              {currentScene.ctaPrimary}
-              <ArrowUpRight className="w-4 h-4" />
-            </button>
-
-            <button
-              onClick={() =>
-                setActiveModal(currentScene.id === 'ceo' ? 'ceo' : 'story')
-              }
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl font-medium text-sm bg-emerald-950/60 hover:bg-emerald-900/70 text-emerald-100 border border-emerald-400/30 backdrop-blur-md transition cursor-pointer"
-            >
-              {currentScene.ctaSecondary}
-            </button>
-          </div>
-        </div>
-
-        {/* Right Etched Glass Monolith Card */}
-        <div className="lg:col-span-5">
-          <div className="relative rounded-3xl p-6 sm:p-8 bg-[#041d15]/65 border border-emerald-400/35 backdrop-blur-2xl shadow-[0_0_60px_rgba(16,185,129,0.16)]">
-            <div className="flex items-center justify-between pb-4 mb-5 border-b border-emerald-400/20">
-              <span className="text-xs font-mono tracking-widest text-emerald-300">
-                {currentScene.tag}
-              </span>
-              <span className="inline-flex items-center gap-1.5 text-xs font-mono text-cyan-300">
-                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-                GLASS MONOLITH
-              </span>
+      <main className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 pt-8 md:pt-12 pb-28 min-h-[calc(100vh-84px)]">
+        <div className="grid grid-cols-1 lg:grid-cols-[1.08fr_0.92fr] gap-8 lg:gap-12 items-center">
+          {/* Left Narrative Column */}
+          <div className="space-y-6">
+            <div className="flex items-center gap-2.5">
+              <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-400/30 backdrop-blur-md">
+                <Sparkles className="w-3.5 h-3.5 text-emerald-300" />
+                <span className="text-xs font-mono tracking-wider text-emerald-200">
+                  {currentScene.badge}
+                </span>
+              </div>
+              <div className="hidden sm:inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-300/70">
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 shadow-[0_0_10px_#34d399]" />
+                SYSTEMS ONLINE
+              </div>
             </div>
 
-            <h2 className="text-lg font-mono font-semibold text-emerald-200 mb-3">
-              {currentScene.monolithTitle}
-            </h2>
+            <h1 className="max-w-3xl text-4xl sm:text-6xl lg:text-[64px] font-bold tracking-[-0.045em] leading-[0.98] text-white">
+              {currentScene.title}
+            </h1>
 
-            <blockquote className="text-sm sm:text-base italic text-emerald-50/90 bg-emerald-950/50 border-l-2 border-emerald-400 pl-4 py-3 rounded-r-xl mb-6">
-              {currentScene.monolithQuote}
-            </blockquote>
+            <p className="text-base sm:text-lg text-emerald-100/70 max-w-xl leading-relaxed">
+              {currentScene.subtitle}
+            </p>
 
-            {/* Etched Metrics Grid */}
-            <div className="grid grid-cols-3 gap-3 mb-6">
+            <div className="flex flex-wrap items-center gap-3 pt-1">
+              <button
+                onClick={handlePrimaryAction}
+                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl font-semibold text-sm bg-gradient-to-r from-emerald-400 to-cyan-400 text-[#02130e] shadow-[0_14px_40px_rgba(16,185,129,0.22)] hover:-translate-y-0.5 transition cursor-pointer"
+              >
+                {currentScene.ctaPrimary}
+                <ArrowUpRight className="w-4 h-4" />
+              </button>
+
+              <button
+                onClick={() =>
+                  setActiveModal(currentScene.id === 'ceo' ? 'ceo' : 'story')
+                }
+                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl font-medium text-sm bg-white/[0.045] hover:bg-white/[0.075] text-emerald-100 border border-white/10 backdrop-blur-md transition cursor-pointer"
+              >
+                {currentScene.ctaSecondary}
+              </button>
+            </div>
+
+            <div className="grid grid-cols-3 max-w-xl gap-2.5 pt-2">
               {currentScene.monolithMetrics.map((m) => (
                 <div
                   key={m.label}
-                  className="p-3 rounded-2xl bg-[#02120d]/75 border border-emerald-500/20"
+                  className="rounded-xl border border-white/[0.08] bg-[#03140f]/75 px-3 py-3 backdrop-blur-md"
                 >
-                  <div className="text-[10px] font-mono text-emerald-300/70">
+                  <div className="text-[9px] font-mono tracking-wider text-emerald-300/55">
                     {m.label}
                   </div>
-                  <div className="text-xs sm:text-sm font-bold font-mono text-white mt-1">
+                  <div className="mt-1 text-sm font-bold font-mono text-white">
                     {m.value}
                   </div>
                 </div>
               ))}
             </div>
+          </div>
 
-            {/* Founder Signature Strip */}
-            <div className="flex items-center justify-between pt-4 border-t border-emerald-400/20">
-              <div className="flex items-center gap-3">
-                <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-emerald-500 to-cyan-400 flex items-center justify-center text-[#02130e] font-bold text-xs">
-                  EM
+          {/* Immediate visual preview */}
+          <div className="relative lg:mt-2">
+            <div className="absolute -inset-5 rounded-[32px] bg-emerald-400/[0.055] blur-2xl" />
+            <div className="relative overflow-hidden rounded-[24px] border border-emerald-300/20 bg-[#03130e]/90 p-2.5 shadow-[0_24px_80px_rgba(0,0,0,0.38)]">
+              <div className="flex items-center justify-between px-3 py-2.5">
+                <div className="flex items-center gap-1.5">
+                  <span className="w-2 h-2 rounded-full bg-emerald-400" />
+                  <span className="w-2 h-2 rounded-full bg-cyan-400/70" />
+                  <span className="w-2 h-2 rounded-full bg-white/20" />
                 </div>
+                <span className="text-[10px] font-mono tracking-[0.18em] text-emerald-300/60">
+                  LIVE PREVIEW
+                </span>
+              </div>
+              <img
+                src={previewBanner}
+                alt="GTC cyber-emerald architectural preview"
+                className="aspect-[12/5] w-full rounded-[16px] border border-white/[0.06] object-cover"
+              />
+              <div className="grid grid-cols-[1fr_auto] items-center gap-3 px-3 py-3">
                 <div>
                   <div className="text-xs font-semibold text-white">
-                    Emilio Munene
+                    {currentScene.monolithTitle}
                   </div>
-                  <div className="text-[11px] font-mono text-emerald-300/75">
-                    Founder &amp; CEO, GTC
+                  <div className="mt-0.5 text-[10px] font-mono text-emerald-300/60">
+                    {currentScene.tag}
                   </div>
                 </div>
+                <div className="flex items-center gap-1.5 text-[10px] font-mono text-cyan-300">
+                  <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
+                  RENDERING
+                </div>
               </div>
-              <button
-                onClick={() => setActiveModal('ceo')}
-                className="text-xs font-mono text-cyan-300 hover:text-cyan-200 underline underline-offset-4 cursor-pointer"
-              >
-                Dossier &rarr;
-              </button>
             </div>
           </div>
         </div>
